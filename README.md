@@ -181,4 +181,12 @@ $ cat current_focus.txt
 <p align="center">
   <sub>Learning. Building. Breaking things (ethically). Securing them.</sub>
 </p>
+## `CONTRIBUTION ACTIVITY`
 
+<div align="center">
+  <img
+    src="https://raw.githubusercontent.com/malakmiryash-commits/malakmiryash-commits/output/github-contribution-grid-snake.svg"
+    alt="GitHub contribution snake animation"
+    width="100%"
+  />
+</div>
