@@ -132,4 +132,11 @@ An academic Machine Learning micro-project that analyses product reviews using N
 <sub>Project Status: Under Development</sub>
 
 [View Repository](https://github.com/malakmiryash-commits/ReviewSense)
+---
 
+## 📊 GitHub Activity
+
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=malakmiryash-commits&show_icons=true&hide_border=true&theme=transparent" height="160" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=malakmiryash-commits&layout=compact&hide_border=true&theme=transparent" height="160" />
+</p>
