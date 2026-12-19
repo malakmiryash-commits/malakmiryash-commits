@@ -27,3 +27,36 @@ Learn. Experiment. Build. Secure.
 **Exploring systems. Understanding threats. Building security.**
 
 </div>
+
+## `whoami` — About Me
+
+I'm Yash, a B.Tech Computer Science student specializing
+in Cybersecurity.
+
+I'm interested in understanding how systems work,
+how vulnerabilities are discovered, and how they
+can be secured.
+
+Currently exploring:
+
+- Network Security & Traffic Analysis
+- Security Operations (SOC)
+- Web Application Security
+- Python for Security Automation
+- AI × Cybersecurity
+
+I believe in learning through practical experimentation,
+building projects, and breaking things in controlled labs.
+
+---
+
+## `~/current-focus`
+
+```text
+[01] Linux & System Administration     [LEARNING]
+[02] Computer Networking               [LEARNING]
+[03] Python for Cybersecurity          [BUILDING]
+[04] Web Security & Burp Suite         [PRACTICING]
+[05] Security Monitoring & Log Analysis [BUILDING]
+```
+
