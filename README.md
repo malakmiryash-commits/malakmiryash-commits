@@ -158,3 +158,32 @@ An academic Machine Learning micro-project that analyses product reviews using N
 - **Mini SOC Log Analyzer** — Python-based security log analysis.
 - **ReviewSense** — NLP and unsupervised review analysis.
 - **Security Labs** — Web security, networking and hands-on practice.
+  
+## `CURRENT FOCUS`
+
+```bash
+$ cat current_focus.txt
+```
+
+- Strengthening Linux and networking fundamentals.
+- Practising web application security with Burp Suite and PortSwigger.
+- Building Python tools for security automation and log analysis.
+- Exploring the intersection of Artificial Intelligence and Cybersecurity.
+- Preparing for cybersecurity internship opportunities.
+
+## `CONNECT`
+
+<p align="left">
+  <a href="https://github.com/malakmiryash-commits">
+    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=39D353" />
+  </a>
+  <a href="www.linkedin.com/in/yash-malakmir">
+    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=39D353" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <sub>Learning. Building. Breaking things (ethically). Securing them.</sub>
+</p>
