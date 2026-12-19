@@ -2,7 +2,9 @@
   <img src="yash-github-banner.svg" width="100%" />
 </div>
 <div align="center">
-
+<div align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=39D98A&center=true&vCenter=true&width=650&lines=Cybersecurity+Student;Exploring+Network+Security;Building+Python+Security+Tools;Learning+Web+Application+Security;AI+%C3%97+Cybersecurity" />
+</div>
 # YASH MALAKMIR
 
 `CYBERSECURITY STUDENT` · `SECURITY ENTHUSIAST`
