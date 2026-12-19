@@ -181,3 +181,6 @@ $ cat current_focus.txt
 <p align="center">
   <sub>Learning. Building. Breaking things (ethically). Securing them.</sub>
 </p>
+<div align="center">
+  <img src="yash-github-banner.svg" width="100%" />
+</div>
