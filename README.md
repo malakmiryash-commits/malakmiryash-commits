@@ -91,3 +91,45 @@ building projects, and breaking things in controlled labs.
   <img src="https://img.shields.io/badge/VirtualBox-111111?style=flat-square&logo=virtualbox&logoColor=183A61"/>
 </p>
 
+## 🚀 Featured Projects
+
+### 1. Mini SOC Log Analyzer
+**Python | Log Analysis | Security Automation**
+
+A Python-based security tool that analyses authentication logs, detects failed login attempts, identifies suspicious IP addresses, and generates a security report.
+
+- Implemented log parsing and failed-login detection.
+- Used regular expressions and IP address validation.
+- Practised file handling, dictionaries, and basic security monitoring logic.
+
+[View Repository](https://github.com/malakmiryash-commits/mini-soc-log-analyzer)
+
+---
+
+### 2. ResQID — Rural Healthcare Continuity Platform
+**Python | FastAPI | React | PostgreSQL | Redis | Docker**
+
+A Smart India Hackathon project focused on improving rural healthcare coordination through a digital platform connecting households, ASHA workers, and Primary Health Centres.
+
+- Designed around patient follow-ups, triage, referrals, and healthcare coordination.
+- Built around a modern full-stack architecture.
+- Explores offline synchronization and healthcare data interoperability.
+
+[View Repository](https://github.com/praj-783/ResQID)
+
+---
+
+### 3. ReviewSense — Review Sentiment Analysis & Aspect Grouping
+**Python | NLP | Scikit-learn | GMM | Streamlit**
+
+An academic Machine Learning micro-project that analyses product reviews using NLP and unsupervised learning.
+
+- Identifies positive, negative, and neutral sentiment.
+- Extracts product-related aspects such as battery, camera, and performance.
+- Uses TF-IDF and Gaussian Mixture Models to group similar reviews.
+- Planned interactive visualizations through Streamlit and Plotly.
+
+<sub>Project Status: Under Development</sub>
+
+[View Repository](https://github.com/malakmiryash-commits/ReviewSense)
+
