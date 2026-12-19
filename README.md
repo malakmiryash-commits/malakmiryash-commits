@@ -153,12 +153,6 @@ An academic Machine Learning micro-project that analyses product reviews using N
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakmiryash-commits&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" height="165" />
 </p>
 
-## `CURRENTLY BUILDING`
-
-- **Mini SOC Log Analyzer** — Python-based security log analysis.
-- **ReviewSense** — NLP and unsupervised review analysis.
-- **Security Labs** — Web security, networking and hands-on practice.
-  
 ## `CURRENT FOCUS`
 
 ```bash
