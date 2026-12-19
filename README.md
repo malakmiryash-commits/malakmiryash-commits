@@ -132,11 +132,29 @@ An academic Machine Learning micro-project that analyses product reviews using N
 <sub>Project Status: Under Development</sub>
 
 [View Repository](https://github.com/malakmiryash-commits/ReviewSense)
----
+## `SYSTEM STATUS`
 
-## 📊 GitHub Activity
+```text
+┌──[ yash@github ]─────────────────────────────┐
+│                                              │
+│  STATUS       : ACTIVE                       │
+│  ROLE         : CYBERSECURITY STUDENT         │
+│  PRIMARY OS   : KALI LINUX                   │
+│  FOCUS        : SECURITY + AUTOMATION        │
+│  CURRENT MODE : BUILDING / LEARNING          │
+│                                              │
+└──────────────────────────────────────────────┘
+```
+
+## `GITHUB ACTIVITY`
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=malakmiryash-commits&show_icons=true&hide_border=true&theme=transparent" height="160" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=malakmiryash-commits&layout=compact&hide_border=true&theme=transparent" height="160" />
+  <img src="https://github-readme-stats.vercel.app/api?username=malakmiryash-commits&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&rank_icon=github" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=malakmiryash-commits&layout=compact&hide_border=true&bg_color=0d1117&title_color=39d353&text_color=c9d1d9" height="165" />
 </p>
+
+## `CURRENTLY BUILDING`
+
+- **Mini SOC Log Analyzer** — Python-based security log analysis.
+- **ReviewSense** — NLP and unsupervised review analysis.
+- **Security Labs** — Web security, networking and hands-on practice.
