@@ -1,16 +1,29 @@
-## Hi there 👋
 
-<!--
-**malakmiryash-commits/malakmiryash-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# YASH MALAKMIR
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`CYBERSECURITY STUDENT` · `SECURITY ENTHUSIAST`
+
+</div>
+
+```bash
+┌──(yash㉿kali)-[~]
+└─$ whoami
+
+Cybersecurity student exploring the world of
+network security, defensive security and AI.
+
+┌──(yash㉿kali)-[~]
+└─$ cat mission.txt
+
+Learn. Experiment. Build. Secure.
+```
+
+---
+
+<div align="center">
+
+**Exploring systems. Understanding threats. Building security.**
+
+</div>
